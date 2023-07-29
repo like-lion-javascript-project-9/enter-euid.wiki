@@ -8,3 +8,7 @@
 
 - 작업상세내용
   - 추가할게 있으면 추가하기..
+
+![image](https://github.com/like-lion-javascript-project-9/enter-euid/assets/122072365/ce7537a5-ef53-4683-8ec5-40d2a8703bd0)
+
+_이슈 관련 템플릿 예시_
